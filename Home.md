@@ -1,6 +1,6 @@
 Welcome to the 2016.code4lib.org wiki!
 
-Here's how to get started:
+Here's how to get started and contribute:
 
 1. cd to repo root and ```git pull```
 2. ```bundle install```
