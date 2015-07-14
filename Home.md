@@ -9,10 +9,11 @@ Here's how to get started:
 5. git checkout -b issue-3
 6. make changes
 7. check localhost:4000
-8. git add {changed-files}
-9. git commit -m "fixes issue #3"
-10. git push
-11. git checkout master
+8. ```git add {changed-files}```
+9. ```git commit -m "fixes issue #3"```
+10. ```git push```
+11. ```git checkout master```
 12. go to https://github.com/code4lib/2016.code4lib.org
 13. make a pull request base:gh-pages and compare:master
 14. wait for someone to test your changes and merge
+15. do the dance of joy
