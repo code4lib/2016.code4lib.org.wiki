@@ -8,7 +8,7 @@ Here's how to get started and contribute:
 4. check localhost:4000
 5. git checkout -b issue-3
 6. make changes
-7. check http://localhost:4000 to see your changes
+7. check [http://localhost:4000](http://localhost:4000) to see your changes
 8. ```git add {changed-files}```
 9. ```git commit -m "fixes issue #3"```
 10. ```git push```
