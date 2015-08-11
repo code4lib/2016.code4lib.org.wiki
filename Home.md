@@ -1,6 +1,6 @@
 Welcome to the 2016.code4lib.org wiki!
 
-Here's how to get started and contribute:
+### Here's how to get started and contribute:
 
 1. cd to repo root and ```git pull```
 2. ```bundle install```
@@ -18,6 +18,6 @@ Here's how to get started and contribute:
 14. wait for someone to test your changes and merge
 15. do the dance of joy
 
-## To update the public site with any new changes:
+### To update the public site with any new changes:
 1. make a pull request base:gh-pages and compare:master 
 2. Master should be up to date; you can merge your own pull request here.
