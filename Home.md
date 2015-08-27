@@ -1,7 +1,14 @@
 Welcome to the 2016.code4lib.org wiki!
 
+## Quick-start guide 
 ### Here's how to get started and contribute:
+#### Install Jekyll
+* [Official Jekyll installation instructions](http://jekyllrb.com/docs/installation/)
+* If you have [RubyGems](https://rubygems.org/pages/download), just enter 'gem install jekyll' in your terminal
+* Be sure to check that you have the dependencies installed first!
 
+***
+#### Once you've got Jekyll installed:
 1. cd to repo root and ```git pull```
 2. ```bundle install```
 3. ```bundle exec jekyll serve```
