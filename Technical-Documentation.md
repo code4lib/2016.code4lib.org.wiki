@@ -13,8 +13,9 @@ After following the instructions on the [Home Page](https://github.com/code4lib/
 ### Relative vs. absolute paths
 
 When you clone the master branch for local development:
-1. When editing on your local machine, you'll have to change the entry in "_data/path.yml" from '/2016.code4lib.org/' to '/'. Make sure your _data/path.yml file is in the .gitignore file and the only content in the path.yml file is: '/'. 
-2. When using absolute paths in your html, use "{{ site.data.path }}absolute/path/to/whatever"
+
+* When editing on your local machine, you'll have to change the entry in "_data/path.yml" from '/2016.code4lib.org/' to '/'. Make sure your _data/path.yml file is in the .gitignore file and the only content in the path.yml file is: '/'. 
+* When using absolute paths in your html, use "{{ site.data.path }}absolute/path/to/whatever"
 
 ### Updating less variables for Bootstrap
 
@@ -27,6 +28,6 @@ When you clone the master branch for local development:
 -Data is [here](url)
 
 ## Additional Resources
-[Official Jekyll Documentation](http://jekyllrb.com/docs/home/)
-[Jekyll cheat sheet's Tags and Filters page](http://jekyll.pygmeeweb.com/tests/)
-[Liquid Documentation](https://github.com/Shopify/liquid/wiki)
+* [Official Jekyll Documentation](http://jekyllrb.com/docs/home/)
+* [Jekyll cheat sheet's Tags and Filters page](http://jekyll.pygmeeweb.com/tests/)
+* [Liquid Documentation](https://github.com/Shopify/liquid/wiki)
