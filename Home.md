@@ -22,3 +22,6 @@ Welcome to the 2016.code4lib.org wiki!
 ### To update the public site with any new changes:
 1. make a pull request base:gh-pages and compare:master 
 2. Master should be up to date; you can merge your own pull request here.
+
+### Resources
+[Technical Documentation](https://github.com/code4lib/2016.code4lib.org/wiki/Technical-Documentation) from the Website Working Group.
