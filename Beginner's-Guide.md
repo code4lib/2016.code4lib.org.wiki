@@ -42,23 +42,24 @@ You'll need a GitHub account. New to GitHub? Check out a tutorial on [getting st
     * Now you need a branch for the issue you're working on. If you're working on an issue from the [issues listed on GH](https://github.com/code4lib/2016.code4lib.org/issues), you can name it issue-3 (or whatever the number is). To do this:
         * ```git checkout -b issue-3```
     * You now have a branch called 'issue-3'
-    * If you're updating something other than an issue, give your branch a descriptive name like `fix-broken-header'
-    * Make sure you're on the new branch. ```git branch``` should show an asterisk next to the newly created branch. 
+    * If you're updating something other than an issue, give your branch a descriptive name like 'fix-broken-header'
+    * Make sure you're on the new branch. ```git branch``` should show an asterisk next to the newly created branch.
 
 #### Step 3: Make edits
-    * Some pages, like Speakers, pull data from ```_data/fileName.yml```
-    * Look for footers and headers in the ```_includes``` directory 
-    * Check [http://localhost:4000](http://localhost:4000) to see your changes
+* Some pages, like Speakers, pull data from ```_data/fileName.yml```
+* Look for footers and headers in the ```_includes``` directory 
+* Check [http://localhost:4000](http://localhost:4000) to see your changes
+
 
 #### Step 4: Commit and submit pull request
-    1. ```git add {changed-files}```
-    2. ```git commit -m "fixes issue #3"``` - add a message in the quotes to explain what the changes do
-    3. Add your branch to the remote ```git push --set-upstream origin issue-3``` -replace 'issue-3' with the name of your branch 
-    4. ```git checkout master```
-    5. In a browser go to https://github.com/code4lib/2016.code4lib.org
-    6. Make a pull request base:master and compare:issue-3, where issue-3 is your branch
-    7. Wait for someone to test your changes and merge
-    8. Do the dance of joy
+1. ```git add {changed-files}```
+2. ```git commit -m "fixes issue #3"``` - add a message in the quotes to explain what the changes do
+3. Add your branch to the remote ```git push --set-upstream origin issue-3``` -replace 'issue-3' with the name of your branch 
+```git checkout master```
+5. In a browser go to https://github.com/code4lib/2016.code4lib.org
+6. Make a pull request base:master and compare:issue-3, where issue-3 is your branch
+7. Wait for someone to test your changes and merge
+8. Do the dance of joy
 
 ***
 
