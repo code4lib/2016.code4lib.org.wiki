@@ -6,6 +6,7 @@ Welcome to the 2016.code4lib.org wiki!
 2. ```bundle install```
 3. ```bundle exec jekyll serve```
 4. check localhost:4000
+5. make sure that your ```_data/path.yml``` file's content is simply ```'/'```
 5. git checkout -b issue-3
 6. make changes
 7. check [http://localhost:4000](http://localhost:4000) to see your changes
