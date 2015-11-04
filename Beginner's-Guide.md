@@ -35,10 +35,6 @@ You'll need a GitHub account. New to GitHub? Check out a tutorial on [getting st
 
 * Check out the site
     * Open a browser and go to localhost:4000
-    * Looks kinda funny, no?
-    * The site is configured to find css and scripts on the production server, not on your local machine so...
-        * Open the file ```_data/path.yml``` and edit it so that it only contains ```'/'```
-        * You don't want that change to get pushed up to the production server, so open up ```.gitignore``` and add this line: ```_data/path.yml``` to the end of the file and save it. This will leave that file out when you commit your changes.
     * Now you need a branch for the issue you're working on. If you're working on an issue from the [issues listed on GH](https://github.com/code4lib/2016.code4lib.org/issues), you can name it issue-3 (or whatever the number is). To do this:
         * ```git checkout -b issue-3```
     * You now have a branch called 'issue-3'
